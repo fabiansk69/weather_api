@@ -21,3 +21,13 @@ coverage.*
 !.pre-commit-config.yaml
 
 .idea
+
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+db.sqlite3
+.env
+*.log
